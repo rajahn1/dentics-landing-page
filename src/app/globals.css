@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --color-primary: #516EFF;
+  --color-secondary: #FFD700;
+  --color-dark-primary: #18181B;
+  --color-dark-secondary: #52525B;
+  --color-dark-777: #777777;
+}
+
+.ubuntu-sans {
+  font-family: --font-ubuntu-sans;
+}
+
+.H1-B {
+  @apply font-bold text-6xl leading-16;
+}
+
+.H2-SM {
+  @apply font-semibold text-5xl leading-16
+}
+
+.H3-SB {
+  @apply font-semibold text-4xl leading-11;
+}
+
+.H4-R {
+  @apply font-normal text-3xl leading-16;
+
+}
+
+.H5-M {
+  @apply font-bold text-2xl leading-9;
+}
+
+.P1-R {
+  @apply font-normal text-lg leading-6
+}
+
+.P2-R {
+  @apply font-bold text-5xl leading-16;
+}
+
+.P3-R {
+  @apply font-normal text-lg leading-8
+}
+
+.P4-SB {
+  @apply font-bold text-5xl leading-16;
+}
+
+.P5-R {
+  @apply font-bold text-5xl leading-16;
+}
+
+.P6-R {
+  @apply font-normal text-lg leading-8;
+}
+
+.P7-M {
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 32px;
+}
+
+.P8-R {
+  @apply font-normal text-sm leading-5;
+}
